@@ -8,6 +8,6 @@ Absento is built using modern, scalable technologies:
 - **Authentication:** JWT / Role-based  
 - **Notifications:** Email (SMTP / SendGrid)  
 - **Version Control:** GitHub (public repo)  
-- **Deployment:** Vercel / Heroku / Azure
+- **Deployment:** Azure and netlify
 
 > Related pages: [Features](Features)
